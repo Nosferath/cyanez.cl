@@ -22,6 +22,11 @@
       "prBodyNotes": [
         "**⚠️ This is a MAJOR version update.** Review changelog for breaking changes, required migrations, or data incompatibilities before merging."
       ]
+    },
+    {
+      "description": "eslint-config-next >=16.5 caps peer typescript <6.1; this repo is on TS7, so npm can't resolve the lockfile and the whole minor/patch group fails (PR #53). Lint is already off until typescript-eslint supports TS7 (vela/agent #27); lift this hold then.",
+      "matchPackageNames": ["eslint-config-next"],
+      "allowedVersions": "<16.5.0"
     }
   ]
 }
